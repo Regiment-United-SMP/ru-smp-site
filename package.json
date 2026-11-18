@@ -1,0 +1,23 @@
+{
+  "name": "eb14d60d072b",
+  "type": "module",
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@astrojs/starlight": "^0.43.1",
+    "@img/sharp-wasm32": "^0.35.5",
+    "astro": "^7.3.6",
+    "lucode-starlight": "^1.0.0",
+    "sharp": "^0.35.5",
+    "vercel": "^66.1.0"
+  },
+  "overrides": {
+    "satteri": "0.11.7"
+  }
+}
