@@ -11,10 +11,11 @@ export default defineConfig({
 			title: 'RU★SMP',
 			sidebar: [
 				{
-					label: 'Guides',
+					label: 'How-To',
 					items: [
 						// Each item here is one entry in the navigation menu.
-						{ label: 'Guide', slug: 'guides/getting-started' },
+						{ label: 'Getting Started', slug: 'guides/getting-started' },
+						{ label: 'Useful Commands', slug: 'guides/commands' }
 					],
 				},
 				// {
